@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TRADE WITH AVIATOR INDIA KING — Daily Signals</title>
+  <meta name="description" content="Daily high accuracy trading signals. Free, instant, trusted." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-deep: #0a0b0f;
+      --bg-card: rgba(18, 20, 28, 0.85);
+      --accent: #ff6b1a;
+      --accent-soft: rgba(255, 107, 26, 0.15);
+      --gold: #ffc53d;
+      --text: #f4f4f5;
+      --muted: #9ca3af;
+      --border: rgba(255, 255, 255, 0.08);
+      --telegram: #229ed9;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Sora", system-ui, sans-serif;
+      background: var(--bg-deep);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .bg {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background:
+        radial-gradient(ellipse 120% 80% at 50% -20%, rgba(255, 107, 26, 0.25), transparent 55%),
+        radial-gradient(ellipse 80% 50% at 100% 50%, rgba(255, 197, 61, 0.08), transparent 50%),
+        radial-gradient(ellipse 60% 40% at 0% 80%, rgba(34, 158, 217, 0.06), transparent 45%),
+        var(--bg-deep);
+    }
+
+    .noise {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      opacity: 0.04;
+      pointer-events: none;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    .wrap {
+      max-width: 420px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 3rem;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      justify-content: center;
+    }
+
+    .logo {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 1.25rem;
+    }
+
+    .logo img {
+      display: block;
+      max-width: min(220px, 75vw);
+      width: 100%;
+      height: auto;
+      border-radius: 18px;
+      object-fit: contain;
+      border: 2px solid rgba(255, 197, 61, 0.4);
+      box-shadow:
+        0 0 0 1px rgba(255, 255, 255, 0.06),
+        0 12px 40px rgba(0, 0, 0, 0.45),
+        0 0 48px rgba(255, 107, 26, 0.18);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-family: "Archivo Black", sans-serif;
+      font-size: clamp(1rem, 8vw, 1.75rem);
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.75rem;
+      background: linear-gradient(135deg, #fff 0%, #ffc53d 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .sub {
+      font-size: 1.05rem;
+      color: var(--muted);
+      margin-bottom: 0.5rem;
+    }
+
+    .sub strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .earn {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 1rem;
+    }
+
+    .ticks {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 1.75rem;
+    }
+
+    .ticks span {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .ticks .ok {
+      color: #4ade80;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .stat {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1rem 1.1rem;
+      backdrop-filter: blur(12px);
+    }
+
+    .stat .num {
+      font-family: "Archivo Black", sans-serif;
+      font-size: 1.75rem;
+      color: var(--gold);
+      line-height: 1;
+    }
+
+    .stat .lbl {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 0.35rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .signal-box {
+      background: linear-gradient(135deg, var(--accent-soft), transparent);
+      border: 1px solid rgba(255, 107, 26, 0.35);
+      border-radius: 14px;
+      padding: 1rem 1.15rem;
+      margin-bottom: 1rem;
+    }
+
+    .signal-box .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .next-signal {
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    .countdown {
+      font-variant-numeric: tabular-nums;
+      font-weight: 700;
+      color: var(--gold);
+      font-size: 1rem;
+    }
+
+    .urgent {
+      font-size: 0.85rem;
+      color: #fca5a5;
+      margin-top: 0.5rem;
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      width: 100%;
+      padding: 1rem 1.25rem;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 700;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(180deg, #ff8c42 0%, var(--accent) 100%);
+      color: #0a0b0f;
+      box-shadow: 0 8px 28px rgba(255, 107, 26, 0.35);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 32px rgba(255, 107, 26, 0.45);
+    }
+
+    .btn-secondary {
+      margin-top: 0.65rem;
+      background: rgba(34, 158, 217, 0.2);
+      color: #7dd3fc;
+      border: 1px solid rgba(34, 158, 217, 0.45);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(34, 158, 217, 0.3);
+      transform: translateY(-1px);
+    }
+
+    .btn-instagram {
+      margin-top: 0.65rem;
+      background: linear-gradient(135deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      box-shadow: 0 8px 24px rgba(188, 24, 136, 0.25);
+    }
+
+    .btn-instagram:hover {
+      filter: brightness(1.08);
+      transform: translateY(-1px);
+    }
+
+    .footer-note {
+      text-align: center;
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-top: 1.75rem;
+      line-height: 1.5;
+    }
+
+    .footer-note strong {
+      color: #a78bfa;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="bg" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <main class="wrap">
+    <div class="logo">
+      <img
+        src="logo.jpeg"
+        alt="TRADE WITH AVIATOR INDIA KING"
+        width="220"
+        height="220"
+        loading="eager"
+        decoding="async"
+      />
+    </div>
+    <p class="badge">🔥 TRADE WITH AVIATOR INDIA KING</p>
+    <h1>Daily High Accuracy Signals</h1>
+    <p class="sub"><strong>💰</strong> Professional setups — delivered daily</p>
+    <p class="earn">Earn ₹5,000 – ₹20,000 daily</p>
+
+    <div class="ticks">
+      <span><span class="ok">✔</span> Free</span>
+      <span><span class="ok">✔</span> Instant</span>
+      <span><span class="ok">✔</span> Trusted</span>
+    </div>
+
+    <div class="stats">
+      <div class="stat">
+        <div class="num" data-count="91284">91,284</div>
+        <div class="lbl">Members</div>
+      </div>
+      <div class="stat">
+        <div class="num">92%</div>
+        <div class="lbl">Accuracy</div>
+      </div>
+    </div>
+
+    <div class="signal-box">
+      <div class="row">
+        <span class="next-signal">⏳ Next Signal: <time id="next-signal-time">10:00</time></span>
+        <span class="countdown" id="countdown">--:--:--</span>
+      </div>
+      <p class="urgent">⚠ Only 27 spots left today</p>
+    </div>
+
+    <a class="btn btn-primary" href="https://t.me/+w1YPQ2pdTpJiN2I1" target="_blank" rel="noopener noreferrer">
+      🚀 JOIN FREE NOW
+    </a>
+    <a
+      class="btn btn-instagram"
+      href="https://www.instagram.com/aviatorindiaking?igsh=MTJnajBydHZyd2todg%3D%3D"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      📷 Follow on Instagram
+    </a>
+    <a class="btn btn-secondary" href="https://t.me/+w1YPQ2pdTpJiN2I1" target="_blank" rel="noopener noreferrer">
+      ⚡ Get Today’s Signal 🔥
+    </a>
+
+    <p class="footer-note">Ad Managed By — <strong>GAMERAVIATOR INDIA KING</strong></p>
+  </main>
+
+  <script>
+    (function () {
+      var TG = "https://t.me/+w1YPQ2pdTpJiN2I1";
+      if (!document.querySelector('a[href="' + TG + '"]')) return;
+
+      function nextSignalAtTen() {
+        var now = new Date();
+        var next = new Date(now);
+        next.setHours(10, 0, 0, 0);
+        if (now >= next) {
+          next.setDate(next.getDate() + 1);
+        }
+        return next;
+      }
+
+      function pad(n) {
+        return n < 10 ? "0" + n : String(n);
+      }
+
+      function tick() {
+        var target = nextSignalAtTen();
+        var el = document.getElementById("countdown");
+        var timeEl = document.getElementById("next-signal-time");
+        if (!el) return;
+        if (timeEl) {
+          timeEl.textContent = "10:00";
+          timeEl.dateTime = target.toISOString();
+        }
+        var diff = target - Date.now();
+        if (diff <= 0) {
+          el.textContent = "00:00:00";
+          return;
+        }
+        var s = Math.floor(diff / 1000);
+        var h = Math.floor(s / 3600);
+        var m = Math.floor((s % 3600) / 60);
+        var sec = s % 60;
+        el.textContent = pad(h) + ":" + pad(m) + ":" + pad(sec);
+      }
+
+      tick();
+      setInterval(tick, 1000);
+    })();
+  </script>
+</body>
+</html>
